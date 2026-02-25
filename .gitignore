@@ -5,4 +5,4 @@ secrets/*
 vocabularies/*
 
 # Venv
-venv/
+venv/*
